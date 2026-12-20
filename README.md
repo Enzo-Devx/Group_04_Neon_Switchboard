@@ -12,10 +12,10 @@ A graphical Python game built with **Tkinter** where every turn is controlled by
 | Role | Member | GitHub | Scope / Responsibility |
 | :--- | :--- | :--- | :--- |
 | **Game Producer / Team Leader** *(plus Core Implementation)* | **Milan Mojello** *(Leader)* | [@Enzo-Devx](https://github.com/Enzo-Devx) | Repository setup, `bst.py`, `game_logic.py`, `game.py`, `test_bst.py`, `.gitignore`, `screenshots/`, and `README.md` |
-| **Lead Game Programmer** | Dairjen Abasolo | — | BST structure review, search/deletion trace verification, and demo support |
-| **Gameplay and Logic Programmer** | Joniel Amoguis | — | Turn rules, level-order `★+D` logic review, input validation checks, and demo support |
-| **Game Designer and Writer** | Karioca Leigh Ceniza | [@khailleigh](https://github.com/khailleigh) | Interface layout review, rules/story copy, and walkthrough framing |
-| **QA Tester and Documentation Lead** | Jasper Emano | — | Test verification, `contributions.md` coordination, and demo documentation |
+| **Lead Game Programmer** | Dairjen Abasolo | @DJ229 | BST structure review, search/deletion trace verification, and demo support |
+| **Gameplay and Logic Programmer** | Joniel Amoguis | @jonielamoguis | Turn rules, level-order `★+D` logic review, input validation checks, and demo support |
+| **Game Designer and Writer** | Karioca Leigh Ceniza | @khailleigh | Interface layout review, rules/story copy, and walkthrough framing |
+| **QA Tester and Documentation Lead** | Jasper Emano | @Xibalbasuar | Test verification, `contributions.md` coordination, and demo documentation |
 
 ---
 
